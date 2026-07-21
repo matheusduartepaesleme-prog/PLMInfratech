@@ -7,56 +7,80 @@ export default class PortfolioPage {
             <section class="section portfolio-section">
                 <div class="container">
                     <div class="services-header">
-                        <h2>Nosso <span class="text-gradient">Portfólio</span></h2>
-                        <p>Confira alguns dos projetos e soluções entregues pela nossa equipe com máxima qualidade.</p>
+                        <h2>Nosso <span class="text-gradient">Portfólio de Projetos</span></h2>
+                        <p>Soluções inteligentes em infraestrutura elétrica, redes estruturadas, CFTV, controle de acesso e instalações em drywall.</p>
                     </div>
 
                     <div class="portfolio-grid">
-                        <!-- Projeto 1 -->
+                        <!-- Projeto 1: Drywall Paredes e Divisórias -->
                         <div class="portfolio-item">
                             <div class="portfolio-image">
-                                <i class="fa-solid fa-server"></i>
+                                <img src="./assets/images/drywall_projects_1.jpg" alt="Instalação de Drywall - Paredes e Forros Corporativos" class="portfolio-img">
                             </div>
                             <div class="portfolio-content">
-                                <span class="portfolio-tag">Data Center</span>
-                                <h3>Montagem de Rack e Cabeamento</h3>
-                                <p>Estruturação completa de rack de servidores para escritório corporativo, contemplando cabeamento Cat6 e organização de patch panels.</p>
+                                <span class="portfolio-tag">Drywall & Divisórias</span>
+                                <h3>Montagem de Paredes e Forros em Drywall</h3>
+                                <p>Instalação de paredes, nichos e divisórias em drywall com acabamento de alta qualidade para pavimentos corporativos e comerciais.</p>
                             </div>
                         </div>
 
-                        <!-- Projeto 2 -->
+                        <!-- Projeto 2: Drywall Estrutura Metálica -->
+                        <div class="portfolio-item">
+                            <div class="portfolio-image">
+                                <img src="./assets/images/drywall_projects_2.jpg" alt="Estrutura de Drywall e Infraestrutura" class="portfolio-img">
+                            </div>
+                            <div class="portfolio-content">
+                                <span class="portfolio-tag">Drywall & Infraestrutura</span>
+                                <h3>Estruturação e Passagem de Eletrocalhas</h3>
+                                <p>Montagem de estrutura metálica para drywall combinada com passagem de eletrocalhas superiores e tubulações de infraestrutura.</p>
+                            </div>
+                        </div>
+
+                        <!-- Projeto 3: Data Center / Cabeamento -->
+                        <div class="portfolio-item">
+                            <div class="portfolio-image">
+                                <img src="./assets/images/server_rack_banner.jpg" alt="Montagem de Rack e Cabeamento Estruturado" class="portfolio-img">
+                            </div>
+                            <div class="portfolio-content">
+                                <span class="portfolio-tag">Dados & Telecom</span>
+                                <h3>Organização de Racks e Cabeamento Cat6</h3>
+                                <p>Estruturação completa de racks de servidores e patch panels para voz, dados e imagem com alta performance e certificação.</p>
+                            </div>
+                        </div>
+
+                        <!-- Projeto 4: Elétrica Industrial -->
                         <div class="portfolio-item">
                             <div class="portfolio-image">
                                 <i class="fa-solid fa-bolt"></i>
                             </div>
                             <div class="portfolio-content">
                                 <span class="portfolio-tag">Elétrica</span>
-                                <h3>Painel de Distribuição Industrial</h3>
-                                <p>Projeto e montagem de painel elétrico de alta capacidade para galpão industrial, com barramentos isolados e dispositivos de segurança (DRs e DPS).</p>
+                                <h3>Painel de Distribuição Elétrica</h3>
+                                <p>Projeto e montagem de painel elétrico com barramentos isolados, disjuntores de segurança (DRs e DPS) para ambientes corporativos.</p>
                             </div>
                         </div>
 
-                        <!-- Projeto 3 -->
+                        <!-- Projeto 5: CFTV -->
                         <div class="portfolio-item">
                             <div class="portfolio-image">
                                 <i class="fa-solid fa-video"></i>
                             </div>
                             <div class="portfolio-content">
-                                <span class="portfolio-tag">Segurança Eletrônica</span>
-                                <h3>Sistema CFTV Integrado</h3>
-                                <p>Instalação de 32 câmeras IP de alta definição, DVR centralizado e acesso remoto seguro para condomínio logístico.</p>
+                                <span class="portfolio-tag">CFTV & Segurança</span>
+                                <h3>Sistema de Monitoramento Integrado</h3>
+                                <p>Instalação de câmeras de alta definição, DVR centralizado e acesso remoto com segurança para monitoramento contínuo.</p>
                             </div>
                         </div>
-                        
-                        <!-- Projeto 4 -->
+
+                        <!-- Projeto 6: Controle de Acesso -->
                         <div class="portfolio-item">
                             <div class="portfolio-image">
-                                <i class="fa-solid fa-network-wired"></i>
+                                <i class="fa-solid fa-lock"></i>
                             </div>
                             <div class="portfolio-content">
-                                <span class="portfolio-tag">Infraestrutura</span>
-                                <h3>Infraestrutura de Eletrocalhas</h3>
-                                <p>Passagem de infraestrutura aparente em eletrocalhas e conduletes para expansão de postos de trabalho em um call center.</p>
+                                <span class="portfolio-tag">Controle de Acesso</span>
+                                <h3>Controle Eletrônico de Portarias</h3>
+                                <p>Instalação de leitores biométricos, fechaduras eletromagnéticas e controle de acesso integrado para empresas.</p>
                             </div>
                         </div>
                     </div>
