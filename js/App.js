@@ -4,6 +4,8 @@ import Router from './Router.js';
 import HomePage from './pages/HomePage.js';
 import ServicesPage from './pages/ServicesPage.js';
 import ContactPage from './pages/ContactPage.js';
+import AboutPage from './pages/AboutPage.js';
+import PortfolioPage from './pages/PortfolioPage.js';
 
 export default class App {
     constructor() {
@@ -12,7 +14,9 @@ export default class App {
         // Definição das Rotas
         this.routes = [
             { path: '/', component: HomePage },
+            { path: '/sobre', component: AboutPage },
             { path: '/servicos', component: ServicesPage },
+            { path: '/portfolio', component: PortfolioPage },
             { path: '/contato', component: ContactPage }
         ];
 

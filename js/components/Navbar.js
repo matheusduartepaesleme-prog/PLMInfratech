@@ -15,7 +15,9 @@ export default class Navbar {
                 
                 <nav class="navbar-nav">
                     <a href="#/" class="nav-link">Início</a>
+                    <a href="#/sobre" class="nav-link">Sobre Nós</a>
                     <a href="#/servicos" class="nav-link">Serviços</a>
+                    <a href="#/portfolio" class="nav-link">Portfólio</a>
                     <a href="#/contato" class="nav-link btn btn-primary">Fale Conosco</a>
                 </nav>
             </div>
