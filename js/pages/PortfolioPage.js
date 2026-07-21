@@ -190,65 +190,49 @@ export default class PortfolioPage {
 
                         <div class="portfolio-item"
                             data-category="dados"
-                            data-title="Rack de Servidores e Cabeamento Estruturado Cat6"
-                            data-desc="Organização e montagem de rack com patch panels, cabos Cat6 e infraestrutura de redes de dados com alta performance e certificação."
+                            data-title="Organização de Racks e Cabeamento Cat6"
+                            data-desc="Estruturação completa de racks de servidores e patch panels para voz, dados e imagem com alta performance e certificação."
                             data-tag="Dados &amp; Telecom"
-                            data-img="./assets/images/projects_page07.jpg">
+                            data-icon="fa-solid fa-server">
                             <div class="portfolio-image">
-                                <img src="./assets/images/projects_page07.jpg" alt="Rack de Servidores e Cabeamento Cat6" class="portfolio-img">
+                                <i class="fa-solid fa-server"></i>
                             </div>
                             <div class="portfolio-content">
                                 <span class="portfolio-tag">Dados &amp; Telecom</span>
-                                <h3>Rack de Servidores e Cabeamento Cat6</h3>
-                                <p>Organização e montagem de rack com patch panels, cabos Cat6 e infraestrutura de redes de dados com alta performance.</p>
+                                <h3>Organização de Racks e Cabeamento Cat6</h3>
+                                <p>Estruturação completa de racks de servidores e patch panels para voz, dados e imagem com alta performance e certificação.</p>
                             </div>
                         </div>
 
                         <div class="portfolio-item"
                             data-category="eletrica"
-                            data-title="Painel de Distribuição e Quadro Elétrico"
-                            data-desc="Montagem de quadros e painéis elétricos com disjuntores, DRs, DPS e barramentos, garantindo segurança e eficiência energética para ambientes corporativos e industriais."
+                            data-title="Painel de Distribuição Elétrica"
+                            data-desc="Projeto e montagem de painel elétrico com barramentos isolados, disjuntores de segurança (DRs e DPS) para ambientes corporativos."
                             data-tag="Elétrica"
-                            data-img="./assets/images/projects_page09.jpg">
+                            data-icon="fa-solid fa-bolt">
                             <div class="portfolio-image">
-                                <img src="./assets/images/projects_page09.jpg" alt="Painel Elétrico e Quadro de Distribuição" class="portfolio-img">
+                                <i class="fa-solid fa-bolt"></i>
                             </div>
                             <div class="portfolio-content">
                                 <span class="portfolio-tag">Elétrica</span>
-                                <h3>Painel de Distribuição e Quadro Elétrico</h3>
-                                <p>Montagem de quadros e painéis elétricos com disjuntores, DRs, DPS e barramentos para ambientes corporativos e industriais.</p>
+                                <h3>Painel de Distribuição Elétrica</h3>
+                                <p>Projeto e montagem de painel elétrico com barramentos isolados, disjuntores de segurança (DRs e DPS) para ambientes corporativos.</p>
                             </div>
                         </div>
 
                         <div class="portfolio-item"
                             data-category="cftv"
-                            data-title="Câmera CFTV em Fachada Predial"
-                            data-desc="Instalação de câmera bullet de alta definição em fachada corporativa. Sistema integrado com DVR, acesso remoto via mobile e monitoramento 24h."
+                            data-title="Sistema de Monitoramento Integrado (CFTV)"
+                            data-desc="Instalação de câmeras de alta definição, DVR centralizado e acesso remoto com segurança para monitoramento contínuo."
                             data-tag="CFTV &amp; Segurança"
-                            data-img="./assets/images/projects_page07.jpg">
+                            data-icon="fa-solid fa-video">
                             <div class="portfolio-image">
-                                <img src="./assets/images/projects_page07.jpg" alt="Câmera CFTV em Fachada Predial" class="portfolio-img">
+                                <i class="fa-solid fa-video"></i>
                             </div>
                             <div class="portfolio-content">
                                 <span class="portfolio-tag">CFTV &amp; Segurança</span>
-                                <h3>Câmera CFTV em Fachada Predial</h3>
-                                <p>Instalação de câmera bullet de alta definição em fachada corporativa com monitoramento 24h e acesso remoto via mobile.</p>
-                            </div>
-                        </div>
-
-                        <div class="portfolio-item"
-                            data-category="cftv"
-                            data-title="Sistema CFTV Externo — Câmeras em Poste"
-                            data-desc="Instalação de câmeras IP externas em poste com cobertura de área ampla, resistência às intempéries e integração com central de monitoramento remoto."
-                            data-tag="CFTV &amp; Segurança"
-                            data-img="./assets/images/projects_page09.jpg">
-                            <div class="portfolio-image">
-                                <img src="./assets/images/projects_page09.jpg" alt="Câmeras CFTV em Poste" class="portfolio-img">
-                            </div>
-                            <div class="portfolio-content">
-                                <span class="portfolio-tag">CFTV &amp; Segurança</span>
-                                <h3>CFTV Externo — Câmeras em Poste</h3>
-                                <p>Câmeras IP externas de alta definição instaladas em poste, cobertura de grande área com integração a central de monitoramento remoto.</p>
+                                <h3>Sistema de Monitoramento Integrado</h3>
+                                <p>Instalação de câmeras de alta definição, DVR centralizado e acesso remoto com segurança para monitoramento contínuo.</p>
                             </div>
                         </div>
 
