@@ -1,5 +1,6 @@
 import Navbar from './components/Navbar.js';
 import Footer from './components/Footer.js';
+import WhatsAppButton from './components/WhatsAppButton.js';
 import Router from './Router.js';
 import HomePage from './pages/HomePage.js';
 import ServicesPage from './pages/ServicesPage.js';
@@ -36,7 +37,12 @@ export default class App {
         // Render Footer
         const footer = new Footer();
         this.appElement.appendChild(footer.render());
+
+        // Render Botão Flutuante do WhatsApp
+        const whatsappBtn = new WhatsAppButton();
+        this.appElement.appendChild(whatsappBtn.render());
     }
+
 
     init() {
         this.renderStructure();

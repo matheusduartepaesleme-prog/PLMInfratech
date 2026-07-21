@@ -11,11 +11,11 @@ export default class Footer {
                         <div class="footer-logo">
                             <span class="footer-logo-text">PLM <span class="text-gradient">INFRATECH</span></span>
                         </div>
-                        <p class="footer-desc">Soluções completas em elétrica, redes de dados estruturadas e tecnologia para impulsionar o seu negócio com segurança e alta performance.</p>
+                        <p class="footer-desc">Soluções completas em elétrica, redes de dados estruturadas, CFTV e infraestrutura física para impulsionar o seu negócio com segurança e alta performance.</p>
                         <div class="social-links">
-                            <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                            <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://facebook.com" target="_blank" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
                         </div>
                     </div>
 
@@ -23,29 +23,33 @@ export default class Footer {
                     <div class="footer-col">
                         <h3>Nossos Serviços</h3>
                         <ul class="footer-links">
-                            <li><a href="#/servicos">Redes Estruturadas</a></li>
-                            <li><a href="#/servicos">Painel Elétrico</a></li>
-                            <li><a href="#/servicos">Rack de Redes</a></li>
-                            <li><a href="#/servicos">Câmeras de Segurança</a></li>
-                            <li><a href="#/servicos">Infraestruturas em Geral</a></li>
+                            <li><a href="#/servicos">Redes Estruturadas (UTP)</a></li>
+                            <li><a href="#/servicos">Instalações Elétricas</a></li>
+                            <li><a href="#/servicos">Rack de Redes e Data Center</a></li>
+                            <li><a href="#/servicos">CFTV e Segurança</a></li>
+                            <li><a href="#/servicos">Controle de Acesso</a></li>
                         </ul>
                     </div>
 
                     <!-- Col 3 -->
                     <div class="footer-col">
-                        <h3>Contato</h3>
+                        <h3>Fale Conosco</h3>
                         <ul class="contact-info">
                             <li>
-                                <i class="fa-solid fa-location-dot"></i>
-                                <span>Atendimento em todo o território nacional.</span>
+                                <i class="fa-brands fa-whatsapp"></i>
+                                <span>Matheus: (62) 98539-7044</span>
                             </li>
                             <li>
-                                <i class="fa-solid fa-phone"></i>
-                                <span>(XX) XXXX-XXXX</span>
+                                <i class="fa-brands fa-whatsapp"></i>
+                                <span>Araújo: (62) 98108-4927</span>
                             </li>
                             <li>
                                 <i class="fa-solid fa-envelope"></i>
                                 <span>contato@plminfratech.com.br</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-globe"></i>
+                                <span>www.plminfratech.com.br</span>
                             </li>
                         </ul>
                     </div>
