@@ -27,6 +27,16 @@
 <body>
     <div id="app"></div>
 
+    <!-- Script SPA Redirect Handler (GitHub Pages SPA Support) -->
+    <script>
+      (function(){
+        var redirect = sessionStorage.redirect;
+        delete sessionStorage.redirect;
+        if (redirect && redirect !== location.href) {
+          history.replaceState(null, null, redirect);
+        }
+      })();
+    </script>
     <!-- Scripts da Aplicação -->
     <script type="module" src="js/main.js"></script>
 </body>

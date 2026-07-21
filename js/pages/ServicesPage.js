@@ -20,7 +20,7 @@ export default class ServicesPage {
                             <div class="service-content">
                                 <h3>Redes Elétricas</h3>
                                 <p>Instalações, manutenções e projetos elétricos de baixa tensão com segurança, eficiência energética e total conformidade técnica.</p>
-                                <a href="#/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
+                                <a href="/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                         </div>
 
@@ -32,7 +32,7 @@ export default class ServicesPage {
                             <div class="service-content">
                                 <h3>Cabeamento Estruturado (UTP)</h3>
                                 <p>Infraestrutura de rede certificada para voz, dados e imagem, com organização impecável, identificação de cabos e alta performance.</p>
-                                <a href="#/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
+                                <a href="/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                         </div>
 
@@ -44,7 +44,7 @@ export default class ServicesPage {
                             <div class="service-content">
                                 <h3>Redes de Dados e Internet</h3>
                                 <p>Projetos, montagem de racks de servidores e instalação de redes corporativas estáveis e de alto desempenho.</p>
-                                <a href="#/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
+                                <a href="/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                         </div>
 
@@ -56,7 +56,7 @@ export default class ServicesPage {
                             <div class="service-content">
                                 <h3>CFTV & Videomonitoramento</h3>
                                 <p>Sistemas de circuito fechado de TV para monitoramento e segurança 24h de ambientes residenciais, comerciais e industriais.</p>
-                                <a href="#/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
+                                <a href="/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                         </div>
 
@@ -68,7 +68,7 @@ export default class ServicesPage {
                             <div class="service-content">
                                 <h3>Controle de Acesso Eletrônico</h3>
                                 <p>Instalação de sistemas inteligentes de controle de acesso eletrônico (biometria, cartões e fechaduras) com praticidade e segurança.</p>
-                                <a href="#/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
+                                <a href="/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                         </div>
 
@@ -80,7 +80,7 @@ export default class ServicesPage {
                             <div class="service-content">
                                 <h3>Drywall & Divisórias</h3>
                                 <p>Instalação de paredes, forros e divisórias em drywall com acabamento de qualidade, agilidade e versatilidade para seu projeto corporativo.</p>
-                                <a href="#/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
+                                <a href="/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>

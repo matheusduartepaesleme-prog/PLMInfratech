@@ -5,7 +5,7 @@ export default class Navbar {
 
         header.innerHTML = `
             <div class="container">
-                <a href="#/" class="navbar-brand">
+                <a href="/" class="navbar-brand">
                     <img src="./assets/images/logo.png" alt="PLM Infratech Soluções" class="navbar-logo">
                     <span class="navbar-brand-text">
                         PLM <span class="text-gradient">INFRATECH</span>
@@ -17,11 +17,11 @@ export default class Navbar {
                 </button>
 
                 <nav class="navbar-nav">
-                    <a href="#/" class="nav-link">Início</a>
-                    <a href="#/sobre" class="nav-link">Sobre Nós</a>
-                    <a href="#/servicos" class="nav-link">Serviços</a>
-                    <a href="#/portfolio" class="nav-link">Portfólio</a>
-                    <a href="#/contato" class="nav-link">Contato</a>
+                    <a href="/" class="nav-link">Início</a>
+                    <a href="/sobre" class="nav-link">Sobre Nós</a>
+                    <a href="/servicos" class="nav-link">Serviços</a>
+                    <a href="/portfolio" class="nav-link">Portfólio</a>
+                    <a href="/contato" class="nav-link">Contato</a>
                     <a href="https://wa.me/5562985397044" target="_blank" class="nav-link btn btn-primary">
                         <i class="fa-brands fa-whatsapp"></i> Orçamento
                     </a>

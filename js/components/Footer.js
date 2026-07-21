@@ -24,11 +24,11 @@ export default class Footer {
                     <div class="footer-col">
                         <h3>Nossos Serviços</h3>
                         <ul class="footer-links">
-                            <li><a href="#/servicos">Redes Elétricas</a></li>
-                            <li><a href="#/servicos">Cabeamento Estruturado (UTP)</a></li>
-                            <li><a href="#/servicos">CFTV & Videomonitoramento</a></li>
-                            <li><a href="#/servicos">Controle de Acesso Eletrônico</a></li>
-                            <li><a href="#/servicos">Drywall & Divisórias</a></li>
+                            <li><a href="/servicos">Redes Elétricas</a></li>
+                            <li><a href="/servicos">Cabeamento Estruturado (UTP)</a></li>
+                            <li><a href="/servicos">CFTV & Videomonitoramento</a></li>
+                            <li><a href="/servicos">Controle de Acesso Eletrônico</a></li>
+                            <li><a href="/servicos">Drywall & Divisórias</a></li>
                         </ul>
                     </div>
 

@@ -10,8 +10,8 @@ export default class HomePage {
                         <h1>Soluções Inteligentes em <span class="text-gradient">Elétrica, Dados & Drywall</span></h1>
                         <p>Especialistas em infraestrutura elétrica, redes estruturadas de alta velocidade, CFTV, controle de acesso e soluções em drywall para empresas e empreendimentos.</p>
                         <div class="hero-buttons">
-                            <a href="#/servicos" class="btn btn-primary">Conheça Nossos Serviços</a>
-                            <a href="#/contato" class="btn btn-outline">Solicite um Orçamento</a>
+                            <a href="/servicos" class="btn btn-primary">Conheça Nossos Serviços</a>
+                            <a href="/contato" class="btn btn-outline">Solicite um Orçamento</a>
                         </div>
                     </div>
                 </div>
