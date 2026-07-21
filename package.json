@@ -1,0 +1,12 @@
+{
+  "name": "plminfratech",
+  "version": "1.0.0",
+  "description": "PLM Infratech Soluções - Website Oficial",
+  "main": "js/main.js",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
