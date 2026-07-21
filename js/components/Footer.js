@@ -9,6 +9,7 @@ export default class Footer {
                     <!-- Col 1 -->
                     <div class="footer-col">
                         <div class="footer-logo">
+                            <img src="./assets/images/logo.png" alt="PLM Infratech" class="footer-logo-img">
                             <span class="footer-logo-text">PLM <span class="text-gradient">INFRATECH</span></span>
                         </div>
                         <p class="footer-desc">Soluções completas em elétrica, redes de dados estruturadas, CFTV e infraestrutura física para impulsionar o seu negócio com segurança e alta performance.</p>

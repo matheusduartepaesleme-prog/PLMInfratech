@@ -6,6 +6,7 @@ export default class Navbar {
         header.innerHTML = `
             <div class="container">
                 <a href="#/" class="navbar-brand">
+                    <img src="./assets/images/logo.png" alt="PLM Infratech Soluções" class="navbar-logo">
                     <span class="navbar-brand-text">
                         PLM <span class="text-gradient">INFRATECH</span>
                     </span>

@@ -26,6 +26,12 @@
     margin-bottom: 15px;
 }
 
+.footer-logo-img {
+    height: 42px;
+    width: auto;
+    object-fit: contain;
+}
+
 .footer-logo-text {
     font-family: var(--font-heading);
     font-size: 1.5rem;
