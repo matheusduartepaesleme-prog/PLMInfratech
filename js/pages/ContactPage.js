@@ -42,7 +42,8 @@ export default class ContactPage {
                                         <option value="CFTV">CFTV</option>
                                         <option value="Controle de acesso">Controle de acesso</option>
                                         <option value="Redes e internet">Redes e internet</option>
-                                        <option value="Infraestrutura">Infraestrutura</option>
+                                        <option value="Drywall e Divisórias">Drywall e Divisórias</option>
+                                        <option value="Infraestrutura em Geral">Infraestrutura em Geral</option>
                                     </select>
                                 </div>
 
