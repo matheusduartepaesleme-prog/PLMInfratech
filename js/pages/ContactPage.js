@@ -2,7 +2,7 @@ export default class ContactPage {
     render() {
         const page = document.createElement('div');
         page.className = 'page fade-in';
-        
+
         // Estilos específicos para a página de contato injetados diretamente na tag style (Pode ser abstraído para css depois, mas pela rapidez, vamos manter no padrão global/modulado)
         // Como pedimos css modular, vou usar classes e estilizar no global ou criar a classe aqui.
         // Vou criar as classes inline mas referenciando o css já existente global.css (container, btn, section)
@@ -37,11 +37,11 @@ export default class ContactPage {
                             
                             <div class="info-item">
                                 <i class="fa-brands fa-whatsapp"></i>
-                                <span>(XX) XXXXX-XXXX</span>
+                                <span>(62) 98539-7044</span>
                             </div>
                             <div class="info-item">
                                 <i class="fa-solid fa-envelope"></i>
-                                <span>contato@plminfratech.com.br</span>
+                                <span>matheus.leme@plminfratech.com.br</span>
                             </div>
                             <div class="info-item">
                                 <i class="fa-solid fa-clock"></i>
