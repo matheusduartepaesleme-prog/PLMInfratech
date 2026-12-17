@@ -91,4 +91,12 @@ const services = [
     }
 ];
 
+// Cinco imagens ilustrativas adicionais para cada galeria do portfólio.
+services.forEach(service => {
+    service.galleryImages = [
+        service.image,
+        ...Array.from({ length: 5 }, (_, index) => `galeria-${service.id}-${index + 1}.jpg`)
+    ];
+});
+
 export default services;
