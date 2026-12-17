@@ -19,12 +19,6 @@ export default class PortfolioPage {
     render() {
         const page = document.createElement('div');
         page.className = 'page fade-in';
-        const videos = [
-            { service: 'climatizacao', id: 'I3kCDJgN6-A', title: 'Instalação de ar-condicionado split', source: 'Vídeo público de demonstração, publicado por terceiro.' },
-            { service: 'cftv', id: 'nBQEpXyB9WI', title: 'Conexão e cabeamento para CFTV', source: 'Vídeo público de demonstração, publicado por terceiro.' },
-            { service: 'controle-acesso', id: 'WyY1pXTYk50', title: 'Instalação de controle de acesso', source: 'Vídeo público de demonstração, publicado por terceiro.' },
-            { service: 'monitoramento', id: 'iCAPk7UYISk', title: 'Central de monitoramento CFTV', source: 'Vídeo público de demonstração, publicado por terceiro.' }
-        ];
         const requestedCategory = new URLSearchParams(window.location.search).get('categoria');
         const validCategory = services.some(service => service.id === requestedCategory) ? requestedCategory : 'all';
 
@@ -48,13 +42,6 @@ export default class PortfolioPage {
                             </div>
                         </article>`).join('')}
                 </div>
-            </div></section>
-            <section class="section video-section"><div class="container">
-                <div class="services-header"><span class="eyebrow">CONTEÚDO DEMONSTRATIVO</span><h2>Vídeos de <span class="text-gradient">referência</span></h2><p>Vídeos públicos de terceiros relacionados a alguns serviços. Não são gravações de obras ou da equipe da PLM.</p></div>
-                <div class="video-grid">${videos.map(video => {
-                    const service = services.find(item => item.id === video.service);
-                    return `<article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/${video.id}" title="Referência: ${video.title}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div><span class="portfolio-tag">${service.title}</span><h3>${video.title}</h3><p>${video.source}</p></div></article>`;
-                }).join('')}</div>
             </div></section>`;
 
         const filterButtons = page.querySelectorAll('.filter-btn');
