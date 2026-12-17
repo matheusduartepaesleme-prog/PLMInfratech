@@ -2,92 +2,44 @@ export default class ServicesPage {
     render() {
         const page = document.createElement('div');
         page.className = 'page fade-in';
-        
+
+        const services = [
+            ['fa-snowflake', 'Instalação de ar-condicionado', 'Instalação de equipamentos e preparação da infraestrutura necessária para climatizar ambientes comerciais, corporativos e residenciais.', 'climatizacao.png'],
+            ['fa-user-shield', 'Monitoramento e vigilância', 'Soluções integradas de CFTV, acompanhamento de imagens e vigilantes para apoiar a segurança de pessoas, instalações e operações.', 'monitoramento.png'],
+            ['fa-network-wired', 'Infraestrutura completa', 'Planejamento e execução de infraestrutura predial, eletrocalhas, tubulações, passagem de cabos e adequações para receber os sistemas do projeto.', 'equipe-infra.png'],
+            ['fa-bolt', 'Instalações elétricas', 'Instalações e manutenções elétricas de baixa tensão, com foco em segurança, organização e eficiência para cada ambiente.', ''],
+            ['fa-server', 'Redes, dados e cabeamento', 'Cabeamento estruturado, organização de racks, redes corporativas e conectividade para voz, dados e imagem.', 'server_rack_banner.jpg'],
+            ['fa-door-open', 'CFTV e controle de acesso', 'Instalação de câmeras, gravadores, fechaduras e sistemas eletrônicos de acesso integrados à infraestrutura do local.', ''],
+            ['fa-layer-group', 'Drywall e divisórias', 'Paredes, forros e divisórias em drywall para apoiar a implantação e adaptação de espaços comerciais e corporativos.', 'drywall_projects_1.jpg']
+        ];
+
         page.innerHTML = `
             <section class="section">
                 <div class="container">
                     <div class="services-header">
-                        <h2>Soluções <span class="text-gradient">Especializadas</span></h2>
-                        <p>Soluções completas em infraestrutura elétrica e tecnologia para conectar, proteger e otimizar o que é mais importante para o seu negócio.</p>
+                        <h2>Serviços <span class="text-gradient">integrados</span></h2>
+                        <p>Da infraestrutura à operação: uma equipe própria para planejar, instalar e entregar soluções coordenadas para o seu espaço.</p>
                     </div>
-
                     <div class="services-list">
-                        <!-- Serviço 1: Elétrica -->
-                        <div class="service-card">
-                            <div class="service-img-container">
-                                <i class="fa-solid fa-bolt service-icon-large"></i>
-                            </div>
-                            <div class="service-content">
-                                <h3>Redes Elétricas</h3>
-                                <p>Instalações, manutenções e projetos elétricos de baixa tensão com segurança, eficiência energética e total conformidade técnica.</p>
-                                <a href="/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-
-                        <!-- Serviço 2: Cabeamento Estruturado -->
-                        <div class="service-card">
-                            <div class="service-img-container">
-                                <i class="fa-solid fa-network-wired service-icon-large"></i>
-                            </div>
-                            <div class="service-content">
-                                <h3>Cabeamento Estruturado (UTP)</h3>
-                                <p>Infraestrutura de rede certificada para voz, dados e imagem, com organização impecável, identificação de cabos e alta performance.</p>
-                                <a href="/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-
-                        <!-- Serviço 3: Redes e Internet -->
-                        <div class="service-card">
-                            <div class="service-img-container">
-                                <i class="fa-solid fa-server service-icon-large"></i>
-                            </div>
-                            <div class="service-content">
-                                <h3>Redes de Dados e Internet</h3>
-                                <p>Projetos, montagem de racks de servidores e instalação de redes corporativas estáveis e de alto desempenho.</p>
-                                <a href="/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-
-                        <!-- Serviço 4: CFTV -->
-                        <div class="service-card">
-                            <div class="service-img-container">
-                                <i class="fa-solid fa-video service-icon-large"></i>
-                            </div>
-                            <div class="service-content">
-                                <h3>CFTV & Videomonitoramento</h3>
-                                <p>Sistemas de circuito fechado de TV para monitoramento e segurança 24h de ambientes residenciais, comerciais e industriais.</p>
-                                <a href="/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-
-                        <!-- Serviço 5: Controle de Acesso -->
-                        <div class="service-card">
-                            <div class="service-img-container">
-                                <i class="fa-solid fa-lock service-icon-large"></i>
-                            </div>
-                            <div class="service-content">
-                                <h3>Controle de Acesso Eletrônico</h3>
-                                <p>Instalação de sistemas inteligentes de controle de acesso eletrônico (biometria, cartões e fechaduras) com praticidade e segurança.</p>
-                                <a href="/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-
-                        <!-- Serviço 6: Drywall -->
-                        <div class="service-card">
-                            <div class="service-img-container">
-                                <i class="fa-solid fa-layer-group service-icon-large"></i>
-                            </div>
-                            <div class="service-content">
-                                <h3>Drywall & Divisórias</h3>
-                                <p>Instalação de paredes, forros e divisórias em drywall com acabamento de qualidade, agilidade e versatilidade para seu projeto corporativo.</p>
-                                <a href="/contato" class="service-link">Solicitar Orçamento <i class="fa-solid fa-arrow-right"></i></a>
-                            </div>
-                        </div>
+                        ${services.map(([icon, title, desc, image]) => `
+                            <article class="service-card">
+                                <div class="service-img-container ${image ? 'has-image' : ''}">
+                                    ${image ? `<img src="./assets/images/${image}" alt="${title}" loading="lazy">` : `<i class="fa-solid ${icon} service-icon-large" aria-hidden="true"></i>`}
+                                </div>
+                                <div class="service-content">
+                                    <h3>${title}</h3>
+                                    <p>${desc}</p>
+                                    <a href="/contato" class="service-link">Solicitar orçamento <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                                </div>
+                            </article>
+                        `).join('')}
+                    </div>
+                    <div class="team-delivery">
+                        <i class="fa-solid fa-people-group" aria-hidden="true"></i>
+                        <div><h3>Execução com equipe própria</h3><p>A PLM coordena as etapas do serviço com seus próprios profissionais, do preparo do local à finalização, trazendo mais alinhamento durante a execução.</p></div>
                     </div>
                 </div>
-            </section>
-        `;
-
+            </section>`;
         return page;
     }
 }

@@ -8,7 +8,7 @@ export default class AboutPage {
                 <div class="container">
                     <div class="services-header">
                         <h2>Sobre a <span class="text-gradient">PLM Infratech</span></h2>
-                        <p>Excelência e inovação em infraestrutura, redes e soluções elétricas para o seu negócio.</p>
+                        <p>Infraestrutura, climatização e segurança coordenadas para acompanhar cada etapa do seu projeto.</p>
                     </div>
 
                     <div class="about-grid">
@@ -18,8 +18,8 @@ export default class AboutPage {
                         <div class="about-content">
                             <h3>Nossa História e Missão</h3>
                             <p>A PLM Infratech Soluções nasceu com o propósito de entregar tecnologia de ponta e infraestrutura robusta para empresas que não podem parar.</p>
-                            <p>Com anos de experiência no mercado de telecomunicações e elétrica predial/industrial, nossa equipe de especialistas é apaixonada por resolver problemas complexos com eficiência e segurança.</p>
-                            <p>Nossa missão é <strong>conectar e proteger o seu negócio</strong> através de serviços estruturados, desde a instalação de um rack de servidores até o monitoramento avançado por CFTV.</p>
+                            <p>Com equipe própria, coordenamos serviços de infraestrutura, elétrica, redes e instalação de ar-condicionado para ambientes corporativos e comerciais.</p>
+                            <p>Nossa missão é <strong>conectar, climatizar e proteger o seu negócio</strong>, com soluções de CFTV, monitoramento e vigilância, da preparação do espaço à entrega do serviço.</p>
                         </div>
                     </div>
 

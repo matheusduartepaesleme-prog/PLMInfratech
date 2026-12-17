@@ -92,6 +92,13 @@
     font-size: 0.95rem;
 }
 
+.home-proof { padding: 80px 0; }
+.home-proof-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+.home-proof-grid h2 { font-size: 2.4rem; line-height: 1.15; margin: 12px 0 18px; }
+.home-proof-grid p { color: var(--text-muted); margin-bottom: 24px; max-width: 560px; }
+.home-proof-grid img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 16px; border: 1px solid var(--glass-border); }
+.eyebrow { color: var(--light-blue); letter-spacing: .13em; font-size: .78rem; font-weight: 800; }
+
 @media (max-width: 768px) {
     .hero h1 {
         font-size: 2.5rem;
@@ -99,4 +106,6 @@
     .hero-buttons {
         flex-direction: column;
     }
+    .home-proof-grid { grid-template-columns: 1fr; gap: 28px; }
+    .home-proof-grid h2 { font-size: 2rem; }
 }
