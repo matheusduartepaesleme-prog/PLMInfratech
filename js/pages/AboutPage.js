@@ -12,9 +12,10 @@ export default class AboutPage {
                     </div>
 
                     <div class="about-grid">
-                        <div class="about-image">
-                            <i class="fa-solid fa-building-shield"></i>
-                        </div>
+                        <figure class="about-image about-image-photo">
+                            <img src="./assets/images/servico-infraestrutura.jpg" alt="Imagem ilustrativa de equipe técnica executando infraestrutura predial" loading="lazy">
+                            <figcaption>Imagem ilustrativa gerada por IA</figcaption>
+                        </figure>
                         <div class="about-content">
                             <h3>Nossa História e Missão</h3>
                             <p>A PLM Infratech Soluções nasceu com o propósito de entregar tecnologia de ponta e infraestrutura robusta para empresas que não podem parar.</p>

@@ -1,3 +1,5 @@
+import services from '../data/ServicesCatalog.js';
+
 export default class ContactPage {
     render() {
         const page = document.createElement('div');
@@ -37,13 +39,7 @@ export default class ContactPage {
                                     <label for="service">Serviço Desejado</label>
                                     <select id="service" required>
                                         <option value="">Selecione um serviço</option>
-                                        <option value="Instalações elétricas">Instalações elétricas</option>
-                                        <option value="Cabeamento estruturado (UTP)">Cabeamento estruturado (UTP)</option>
-                                        <option value="CFTV">CFTV</option>
-                                        <option value="Controle de acesso">Controle de acesso</option>
-                                        <option value="Redes e internet">Redes e internet</option>
-                                        <option value="Drywall e Divisórias">Drywall e Divisórias</option>
-                                        <option value="Infraestrutura em Geral">Infraestrutura em Geral</option>
+                                        ${services.map(service => `<option value="${service.id}">${service.title}</option>`).join('')}
                                     </select>
                                 </div>
 
@@ -63,7 +59,7 @@ export default class ContactPage {
                             <h3>Canais de <span class="text-gradient">Atendimento</span></h3>
 
                             <p class="contact-desc">
-                                Especialistas em infraestrutura elétrica, redes, CFTV e tecnologia.
+                Soluções integradas em infraestrutura, tecnologia, telecomunicações e serviços operacionais.
                                 Entre em contato e solicite um orçamento rápido via WhatsApp.
                             </p>
 
@@ -124,14 +120,25 @@ export default class ContactPage {
             </section>
         `;
 
+        const requestedService = new URLSearchParams(window.location.search).get('servico');
+        const serviceSelect = page.querySelector('#service');
+        if (requestedService && services.some(service => service.id === requestedService)) {
+            serviceSelect.value = requestedService;
+        }
+
         // Manipulação do Formulário
         const form = page.querySelector('#contact-form');
         if (form) {
             form.addEventListener('submit', (e) => {
                 e.preventDefault();
                 const name = page.querySelector('#name').value;
-                const service = page.querySelector('#service').value;
-                alert(`Obrigado, ${name}! Sua solicitação para "${service}" foi enviada com sucesso. Entraremos em contato em breve!`);
+                const service = page.querySelector('#service').selectedOptions[0].textContent;
+                const email = page.querySelector('#email').value;
+                const phone = page.querySelector('#phone').value;
+                const details = page.querySelector('#message').value;
+                const whatsappText = `Olá! Gostaria de solicitar um orçamento.\n\nNome: ${name}\nServiço: ${service}\nE-mail: ${email}\nTelefone: ${phone}\n\nDetalhes: ${details}`;
+                window.open(`https://wa.me/5562985397044?text=${encodeURIComponent(whatsappText)}`, '_blank', 'noopener');
+                alert('O WhatsApp foi aberto com os dados da solicitação. Revise a mensagem e toque em Enviar para concluir o contato.');
                 form.reset();
             });
         }

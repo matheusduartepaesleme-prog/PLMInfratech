@@ -70,6 +70,7 @@
     overflow: hidden;
     position: relative;
 }
+.portfolio-image .image-label { bottom: 10px; left: 10px; }
 
 .portfolio-img {
     width: 100%;
@@ -136,6 +137,11 @@
     font-size: 0.92rem;
     line-height: 1.5;
 }
+.project-photo-slot { display: flex; align-items: center; gap: 12px; margin-top: 18px; padding: 13px; border: 1px dashed rgba(255,255,255,.2); border-radius: 10px; background: rgba(255,255,255,.025); }
+.project-photo-slot > i { color: var(--light-blue); font-size: 1.25rem; }
+.project-photo-slot div { display: grid; gap: 3px; }
+.project-photo-slot strong { color: var(--text-main); font-size: .84rem; }
+.project-photo-slot span { color: var(--text-muted); font-size: .78rem; line-height: 1.4; }
 
 /* Modal Lightbox de Galeria */
 .portfolio-modal {
